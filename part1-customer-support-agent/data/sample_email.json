@@ -1,0 +1,6 @@
+{
+  "message_id": "demo-refund-001",
+  "sender": "customer@example.com",
+  "subject": "Refund policy",
+  "body": "Can I get a refund for a duplicate charge?"
+}
